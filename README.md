@@ -1,6 +1,6 @@
 <img alt="hedgehog" width="33%" align="right" src="https://github.com/user-attachments/assets/ff561d0d-e716-46d2-9e36-141834396a6a" />
 
-# Hi there 👋
+### Hi there 👋
 
 I'm Vrishab Srivatsa, currently pursuing my MSc in Computer Science at the University of Edinburgh (2025). 
 Based in Edinburgh, I am passionate about Data Science and Product Development.
