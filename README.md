@@ -31,15 +31,13 @@ I'm Vrishab Srivatsa, currently pursuing my MSc in Computer Science at the Unive
 **Current Projects:**
 - Optimisation project in [ClickHouse](https://github.com/vsrivatsa-edinburgh/ClickHouse)
 - Building an AI tool in the productivity space (stay tuned!)
-You'
-Always eager to connect and collaborate on exciting ideas!
 
+Always eager to connect and collaborate on exciting ideas!
 I'm open to career opportunities and collaborations in Data Science, Product, and AI. Feel free to reach out!
 
 📧 vsrivatsa25@gmail.com
 
 [LinkedIn](https://www.linkedin.com/in/vsrivatsa25/)
 
-
-![Hedgehog GIF](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExOG5laHpjZDcxMTJhMGwzN3A0em1hZzB1bGVobWc5NWRyODhrMHI3eiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/NetEYl6Dkwp8AuUlNP/giphy.gif)
+![Hedgehog GIF](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOG5laHpjZDcxMTJhMGwzN3A0em1hZzB1bGVobWc5NWRyODhrMHI3eiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/NetEYl6Dkwp8AuUlNP/giphy.gif)
 
