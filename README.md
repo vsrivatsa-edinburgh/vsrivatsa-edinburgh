@@ -27,6 +27,8 @@ I'm Vrishab Srivatsa, currently pursuing my MSc in Computer Science at the Unive
 - SQL
 - Javascript
 - Rescript
+
+**Current Projects:**
 - Optimisation project in [ClickHouse](https://github.com/vsrivatsa-edinburgh/ClickHouse)
 - Building an AI tool in the productivity space (stay tuned!)
 You'
