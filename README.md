@@ -2,7 +2,8 @@
 
 # Hi there 👋
 
-I'm Vrishab Srivatsa, currently pursuing my MSc in Computer Science at the University of Edinburgh (2025). Based in Edinburgh, I am passionate about Data Science and Product Development.
+I'm Vrishab Srivatsa, currently pursuing my MSc in Computer Science at the University of Edinburgh (2025). 
+Based in Edinburgh, I am passionate about Data Science and Product Development.
 
 
 ---
