@@ -1,4 +1,4 @@
-<img alt="hedgehog" width="33%" align="right" src="https://github.com/user-attachments/assets/ff561d0d-e716-46d2-9e36-141834396a6a" />
+<img width="25%" align="right" alt="Hedgehog" src="https://github.com/user-attachments/assets/bb6f8d1e-8486-404b-887b-8d358cd8d289" />
 
 ### Hi there 👋
 
